@@ -27,13 +27,11 @@
 
 | Project | What I Built | Key Metrics & Stack |
 | :--- | :--- | :--- |
-| **[OrderIntel](https://github.com/Saicharan519)** | Agentic NL-to-SQL analytics agent over 100K e-commerce orders with semantic layer & AST SQL validation. | `100%` routing accuracy · `17% → 83%` SQL accuracy · `0/44` injection bypasses · `800+` CI tests · `LangGraph` `PostgreSQL` `AWS EC2` |
-| **[SourceMind](https://github.com/Saicharan519)** | Multi-modal RAG platform (PDFs + video) with hybrid Qdrant + BM25 + RRF, server-validated citations & MCP server. | `63` pytest tests · SSRF-hardened ingestion · `FastAPI` `LangGraph` `Qdrant` `MCP` |
-| **[AI eBook Creator](https://github.com/Saicharan519)** | TypeScript monorepo AI writing studio with background RAG Story Memory & SSE token-budgeted streaming. | `76%` contradiction detection (`0` false alarms) · `218` CI tests (Playwright E2E) · `TypeScript` `React 19` `pgvector` |
-| **[LinkForge](https://github.com/Saicharan519)** | URL shortener with Redis Streams click analytics deployed on AWS EKS via Terraform, Helm & Argo CD GitOps. | `200 req/s` (`100%` success, `3.4 ms` p95) · `0` failed reqs on pod kill · `FastAPI` `AWS EKS` `Argo CD` |
-| **[SeatLock](https://github.com/Saicharan519)** | Full-stack movie ticketing platform with transactional row locking, PostgreSQL exclusion constraints & Cashfree webhooks. | `1,000` concurrent users → `0` deadlocks · `164` integration + `6` E2E tests · `TypeScript` `Redis` `PostgreSQL` |
-
-> *Tip: Replace the `https://github.com/Saicharan519` links above with the exact repository URLs (and add Live Demo links where available).*
+| **[OrderIntel](https://github.com/Saicharan519/AI-Order-Intelligence-Agent)** | Agentic NL-to-SQL analytics agent over 100K e-commerce orders with semantic layer & AST SQL validation. | `100%` routing accuracy · `17% → 83%` SQL accuracy · `0/44` injection bypasses · `800+` CI tests · `LangGraph` `PostgreSQL` `AWS EC2` |
+| **[SourceMind](https://github.com/Saicharan519/sourcemind)** | Multi-modal RAG platform (PDFs + video) with hybrid Qdrant + BM25 + RRF, server-validated citations & MCP server. | `63` pytest tests · SSRF-hardened ingestion · `FastAPI` `LangGraph` `Qdrant` `MCP` |
+| **[AI eBook Creator](https://github.com/Saicharan519/ai-ebook-creator)** | TypeScript monorepo AI writing studio with background pgvector Story Memory RAG & SSE token-budgeted streaming. | `76%` contradiction detection (`0` false alarms) · `218` CI tests (Playwright E2E) · `TypeScript` `React 19` `pgvector` |
+| **[LinkForge](https://github.com/Saicharan519/linkforge)** | URL shortener with Redis Streams click analytics deployed on AWS EKS via Terraform, Helm & [Argo CD GitOps](https://github.com/Saicharan519/linkforge-gitops). | `200 req/s` (`100%` success, `3.4 ms` p95) · `0` failed reqs on pod kill · `FastAPI` `AWS EKS` `Argo CD` |
+| **[SeatLock](https://github.com/Saicharan519/SeatLock)** | High-concurrency movie ticket booking platform with PostgreSQL row locking, exclusion constraints & Cashfree webhooks. | `1,000` concurrent users → `0` deadlocks · `164` integration + `6` E2E tests · `TypeScript` `Redis` `PostgreSQL` |
 
 ---
 
